@@ -1,0 +1,134 @@
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #202d35;
+  background: #f4f6f7;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 54rem;
+  padding: 2rem 1rem;
+  margin: 0 auto;
+}
+
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+button,
+input {
+  font: inherit;
+  border: 1px solid #81919b;
+  border-radius: 0.25rem;
+  padding: 0.4rem 0.65rem;
+}
+
+input {
+  box-sizing: border-box;
+  max-width: 100%;
+  background: white;
+  color: inherit;
+}
+
+button {
+  color: white;
+  background: #245767;
+  cursor: pointer;
+}
+
+button:disabled {
+  color: #455761;
+  background: #e6ebee;
+  cursor: default;
+}
+
+.exercise,
+.card {
+  background: white;
+  border: 1px solid #ccd5db;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.exercise {
+  margin-top: 1rem;
+}
+
+.exercise > :first-child {
+  margin-top: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.75rem;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.item-list {
+  padding: 0;
+  list-style: none;
+}
+
+.item-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e1e6ea;
+}
+
+.item-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.completed {
+  text-decoration: line-through;
+}
+
+.available {
+  color: #17623c;
+}
+
+.unavailable {
+  color: #a2242c;
+}
+
+.registration-form {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+}
+
+.registration-form p {
+  margin: 0.25rem 0 0;
+}
